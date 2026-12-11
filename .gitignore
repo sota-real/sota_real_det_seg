@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ===== 本项目特定 =====
+# 数据：最小评测集 data/processed/industrial20（20 图 + 标注）随仓库提交；
+# 仅忽略体积大的公开数据集下载与原图池，脚本可重新拉取
+data/raw/coco/
+data/raw/lvis/
+data/raw/images/
+
+# 运行产物与权重
+outputs/*
+!outputs/README.md
+weights/*
+!weights/README.md
+third_party/
+
+# 本地环境与缓存
+.uv/
+*.tmp
+
+# macOS
+.DS_Store

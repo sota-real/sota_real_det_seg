@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this experiment in your work, please cite it as well as the compared methods."
+title: "检测与实例分割 SOTA 实验（YOLOv8 / YOLO26 / RF-DETR-Seg vs SAM 3.1）"
+type: software
+authors:
+  - given-names: "hrzn"
+version: "0.1.0"
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://example.com/sota_real_det_seg"
+abstract: >-
+  sota_real 系列中的检测 / 实例分割方向。在 20 张重工业场景（LVIS val 标注）上，
+  用同一套 pycocotools 指标本机实测闭集检测器与开放词表分割模型的精度、速度、显存与类目覆盖。
+  汇总报告见 README.md，项目概况见 docs/overview.md。

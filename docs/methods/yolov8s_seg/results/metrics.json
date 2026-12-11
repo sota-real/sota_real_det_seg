@@ -1,0 +1,33 @@
+{
+  "method": "yolov8s_seg",
+  "dataset": "industrial20",
+  "metrics": {
+    "box_ap": 0.4193,
+    "box_ap50": 0.4906,
+    "box_ap75": 0.4318,
+    "box_ap_medium": 0.4221,
+    "box_ap_large": 0.3146,
+    "mask_ap": 0.3104,
+    "mask_ap50": 0.4707,
+    "mask_ap75": 0.4083,
+    "mask_ap_medium": 0.3068,
+    "mask_ap_large": 0.2761,
+    "box_ap_coco3": 0.6988,
+    "box_ap50_coco3": 0.8177,
+    "mask_ap_coco3": 0.5173,
+    "mask_ap50_coco3": 0.7845,
+    "ap_truck": 0.5481,
+    "ap_train": 0.404,
+    "ap_boat": 0.6,
+    "ap_machinery": 0.0,
+    "ap_storage_tank": 0.0,
+    "inference_s_per_image": 0.0074,
+    "vram_peak_gb": 0.226,
+    "load_s": 0.23
+  },
+  "artifacts": {
+    "pred_coco.json": "outputs/yolov8s_seg/pred_coco.json",
+    "timings.json": "outputs/yolov8s_seg/timings.json"
+  },
+  "notes": "YOLOv8s-seg（Ultralytics，AGPL-3.0）；计时=单张推理中位数（预热后，不含权重加载）；闭集模型仅能输出 truck/train/boat，machinery 与 storage tank 记为未覆盖。"
+}

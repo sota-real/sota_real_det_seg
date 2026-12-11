@@ -1,0 +1,159 @@
+{
+  "dataset": "industrial20",
+  "built": "2026-12-09",
+  "images": [
+    {
+      "id": "lvis_20182",
+      "file": "images/000000020182.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "5392edd2bed27b5c3d0bf256bbe56c921a9a6ab9e013beabd99d4edbdc39eea0"
+    },
+    {
+      "id": "lvis_29761",
+      "file": "images/000000029761.jpg",
+      "width": 640,
+      "height": 360,
+      "sha256": "f1c55109b06f21bfb682c6e359d0a0761d9aa85d6f2303c2f230907598d43f0f"
+    },
+    {
+      "id": "lvis_30418",
+      "file": "images/000000030418.jpg",
+      "width": 640,
+      "height": 427,
+      "sha256": "37ec4db066075471637ada6af0c0572aa72be7996a1bc6fbd5cdc9720f542ffd"
+    },
+    {
+      "id": "lvis_52609",
+      "file": "images/000000052609.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "995920d378dd03956f351dfd5b7f919cc39e1a8d271dffbd16aaaf4673fa4c67"
+    },
+    {
+      "id": "lvis_137727",
+      "file": "images/000000137727.jpg",
+      "width": 640,
+      "height": 359,
+      "sha256": "791f023a721a8a8bee875d7a41366d0fe284498c9f7c84f673896b9dca8a90d7"
+    },
+    {
+      "id": "lvis_155505",
+      "file": "images/000000155505.jpg",
+      "width": 640,
+      "height": 499,
+      "sha256": "081fa11d6033a2aaf323a518f1f08457d50e3d844b347d615e9a87360b62ead1"
+    },
+    {
+      "id": "lvis_167166",
+      "file": "images/000000167166.jpg",
+      "width": 640,
+      "height": 425,
+      "sha256": "a4bb07d0b15f2a5d5d6177eb8a3343fed454ab5e637da2fc7cd89cc9ab09a395"
+    },
+    {
+      "id": "lvis_180982",
+      "file": "images/000000180982.jpg",
+      "width": 640,
+      "height": 423,
+      "sha256": "d2589a0cf26e46d884b383549d080ef29c870da6a8a9e7a00ae9c8d10b7cf094"
+    },
+    {
+      "id": "lvis_219544",
+      "file": "images/000000219544.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "5636095ae8bd399ae7fefe34b34872073a08be114cd7edeaaa056b1f5a92553d"
+    },
+    {
+      "id": "lvis_229948",
+      "file": "images/000000229948.jpg",
+      "width": 640,
+      "height": 428,
+      "sha256": "0b7d8fbfc3966e04899ceb96a391aacf7805749aee405cfb20226cb189f34009"
+    },
+    {
+      "id": "lvis_356298",
+      "file": "images/000000356298.jpg",
+      "width": 640,
+      "height": 360,
+      "sha256": "60d7dccf7d39ff890e973ebd2e0102e9ff3f5dbe37a04a4d1192fba32a25f889"
+    },
+    {
+      "id": "lvis_361477",
+      "file": "images/000000361477.jpg",
+      "width": 500,
+      "height": 375,
+      "sha256": "3c32f0ca78c968e3cdc2965c54de719c01324c41a20b3f673956cd0d33eda7ba"
+    },
+    {
+      "id": "lvis_376802",
+      "file": "images/000000376802.jpg",
+      "width": 640,
+      "height": 320,
+      "sha256": "6f780feeef69f39e494deff9a69a43df96c85f0cf4c9f9e705ef8182088944a9"
+    },
+    {
+      "id": "lvis_396338",
+      "file": "images/000000396338.jpg",
+      "width": 640,
+      "height": 427,
+      "sha256": "d316e263395e5724b7627cec7df7045df058c746e7180bf93b87d10976c662c6"
+    },
+    {
+      "id": "lvis_417334",
+      "file": "images/000000417334.jpg",
+      "width": 640,
+      "height": 427,
+      "sha256": "448a20c2c58938f158840474742ea63e1b8507af6974da0178545d67b8081238"
+    },
+    {
+      "id": "lvis_419882",
+      "file": "images/000000419882.jpg",
+      "width": 612,
+      "height": 612,
+      "sha256": "06e8cf748cf9c82c66b22e47aa9fb1ed4d93ebefc76f03d4ae823140babe7fa1"
+    },
+    {
+      "id": "lvis_439589",
+      "file": "images/000000439589.jpg",
+      "width": 640,
+      "height": 425,
+      "sha256": "cdc7d7df1c32d850d7509046a7615fefbc10fd2159d2359c6c18fccf31f075e1"
+    },
+    {
+      "id": "lvis_465675",
+      "file": "images/000000465675.jpg",
+      "width": 640,
+      "height": 403,
+      "sha256": "5ce1574df63983dcb03c6ac6c6c115f2ba148ed6d24f1aefc8701c28264ee8ad"
+    },
+    {
+      "id": "lvis_471136",
+      "file": "images/000000471136.jpg",
+      "width": 640,
+      "height": 425,
+      "sha256": "5d1747f0d8131b0d58932c8c7d3c904466f828cf27e218e228e24edd842925eb"
+    },
+    {
+      "id": "lvis_529857",
+      "file": "images/000000529857.jpg",
+      "width": 356,
+      "height": 500,
+      "sha256": "90681f6ef52ad38e66461983be5b49eaabae7cf3ae4f7b5f1a1ca75e4f33b9de"
+    }
+  ],
+  "instances": {
+    "machinery": 11,
+    "boat": 1,
+    "train": 31,
+    "truck": 16,
+    "storage tank": 3
+  },
+  "coco_overlap_categories": [
+    "boat",
+    "train",
+    "truck"
+  ],
+  "min_instance_area_px": 2500
+}

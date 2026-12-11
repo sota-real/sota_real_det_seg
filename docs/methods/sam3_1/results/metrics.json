@@ -1,0 +1,33 @@
+{
+  "method": "sam3_1",
+  "dataset": "industrial20",
+  "metrics": {
+    "box_ap": 0.5739,
+    "box_ap50": 0.6467,
+    "box_ap75": 0.6231,
+    "box_ap_medium": 0.607,
+    "box_ap_large": 0.7806,
+    "mask_ap": 0.5477,
+    "mask_ap50": 0.6465,
+    "mask_ap75": 0.6062,
+    "mask_ap_medium": 0.5714,
+    "mask_ap_large": 0.7408,
+    "box_ap_coco3": 0.4557,
+    "box_ap50_coco3": 0.5463,
+    "mask_ap_coco3": 0.4388,
+    "mask_ap50_coco3": 0.546,
+    "ap_truck": 0.6994,
+    "ap_train": 0.617,
+    "ap_boat": 0.0,
+    "ap_machinery": 0.5639,
+    "ap_storage_tank": 0.8579,
+    "inference_s_per_image": 0.9416,
+    "vram_peak_gb": 4.694,
+    "load_s": 5.08
+  },
+  "artifacts": {
+    "pred_coco.json": "outputs/sam3_1/pred_coco.json",
+    "timings.json": "outputs/sam3_1/timings.json"
+  },
+  "notes": "SAM 3.1（Meta，开放词表文本提示实例分割）；计时=单张推理中位数（预热后，不含权重加载）；闭集模型仅能输出 truck/train/boat，machinery 与 storage tank 记为未覆盖。"
+}

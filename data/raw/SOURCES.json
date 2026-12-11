@@ -1,0 +1,212 @@
+{
+  "dataset": "industrial20",
+  "annotation": {
+    "id": "lvis_v1_val",
+    "url": "https://dl.fbaipublicfiles.com/LVIS/lvis_v1_val.json.zip",
+    "path": "raw/lvis/lvis_v1_val.json",
+    "license": "LVIS v1.0 标注，CC BY 4.0（非商用需遵守 LVIS 条款）"
+  },
+  "selection": "人工挑选并目检的 20 张重工业场景（候选来自 LVIS val 工业类实例面积 ≥ 2500px 的打分池）",
+  "items": [
+    {
+      "id": "lvis_219544",
+      "url": "http://images.cocodataset.org/train2017/000000219544.jpg",
+      "path": "raw/images/000000219544.jpg",
+      "bytes": 125910,
+      "sha256": "5636095ae8bd399ae7fefe34b34872073a08be114cd7edeaaa056b1f5a92553d",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "lvis_20182",
+      "url": "http://images.cocodataset.org/train2017/000000020182.jpg",
+      "path": "raw/images/000000020182.jpg",
+      "bytes": 207787,
+      "sha256": "5392edd2bed27b5c3d0bf256bbe56c921a9a6ab9e013beabd99d4edbdc39eea0",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "lvis_155505",
+      "url": "http://images.cocodataset.org/train2017/000000155505.jpg",
+      "path": "raw/images/000000155505.jpg",
+      "bytes": 186727,
+      "sha256": "081fa11d6033a2aaf323a518f1f08457d50e3d844b347d615e9a87360b62ead1",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 499
+    },
+    {
+      "id": "lvis_52609",
+      "url": "http://images.cocodataset.org/train2017/000000052609.jpg",
+      "path": "raw/images/000000052609.jpg",
+      "bytes": 236020,
+      "sha256": "995920d378dd03956f351dfd5b7f919cc39e1a8d271dffbd16aaaf4673fa4c67",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "id": "lvis_417334",
+      "url": "http://images.cocodataset.org/train2017/000000417334.jpg",
+      "path": "raw/images/000000417334.jpg",
+      "bytes": 236896,
+      "sha256": "448a20c2c58938f158840474742ea63e1b8507af6974da0178545d67b8081238",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "lvis_229948",
+      "url": "http://images.cocodataset.org/val2017/000000229948.jpg",
+      "path": "raw/images/000000229948.jpg",
+      "bytes": 153579,
+      "sha256": "0b7d8fbfc3966e04899ceb96a391aacf7805749aee405cfb20226cb189f34009",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 428
+    },
+    {
+      "id": "lvis_356298",
+      "url": "http://images.cocodataset.org/train2017/000000356298.jpg",
+      "path": "raw/images/000000356298.jpg",
+      "bytes": 202666,
+      "sha256": "60d7dccf7d39ff890e973ebd2e0102e9ff3f5dbe37a04a4d1192fba32a25f889",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": "lvis_361477",
+      "url": "http://images.cocodataset.org/train2017/000000361477.jpg",
+      "path": "raw/images/000000361477.jpg",
+      "bytes": 154015,
+      "sha256": "3c32f0ca78c968e3cdc2965c54de719c01324c41a20b3f673956cd0d33eda7ba",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 500,
+      "height": 375
+    },
+    {
+      "id": "lvis_396338",
+      "url": "http://images.cocodataset.org/val2017/000000396338.jpg",
+      "path": "raw/images/000000396338.jpg",
+      "bytes": 189751,
+      "sha256": "d316e263395e5724b7627cec7df7045df058c746e7180bf93b87d10976c662c6",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "lvis_137727",
+      "url": "http://images.cocodataset.org/val2017/000000137727.jpg",
+      "path": "raw/images/000000137727.jpg",
+      "bytes": 135583,
+      "sha256": "791f023a721a8a8bee875d7a41366d0fe284498c9f7c84f673896b9dca8a90d7",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 359
+    },
+    {
+      "id": "lvis_419882",
+      "url": "http://images.cocodataset.org/val2017/000000419882.jpg",
+      "path": "raw/images/000000419882.jpg",
+      "bytes": 154954,
+      "sha256": "06e8cf748cf9c82c66b22e47aa9fb1ed4d93ebefc76f03d4ae823140babe7fa1",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 612,
+      "height": 612
+    },
+    {
+      "id": "lvis_439589",
+      "url": "http://images.cocodataset.org/train2017/000000439589.jpg",
+      "path": "raw/images/000000439589.jpg",
+      "bytes": 166782,
+      "sha256": "cdc7d7df1c32d850d7509046a7615fefbc10fd2159d2359c6c18fccf31f075e1",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 425
+    },
+    {
+      "id": "lvis_180982",
+      "url": "http://images.cocodataset.org/train2017/000000180982.jpg",
+      "path": "raw/images/000000180982.jpg",
+      "bytes": 238539,
+      "sha256": "d2589a0cf26e46d884b383549d080ef29c870da6a8a9e7a00ae9c8d10b7cf094",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 423
+    },
+    {
+      "id": "lvis_30418",
+      "url": "http://images.cocodataset.org/train2017/000000030418.jpg",
+      "path": "raw/images/000000030418.jpg",
+      "bytes": 218933,
+      "sha256": "37ec4db066075471637ada6af0c0572aa72be7996a1bc6fbd5cdc9720f542ffd",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "id": "lvis_529857",
+      "url": "http://images.cocodataset.org/train2017/000000529857.jpg",
+      "path": "raw/images/000000529857.jpg",
+      "bytes": 200013,
+      "sha256": "90681f6ef52ad38e66461983be5b49eaabae7cf3ae4f7b5f1a1ca75e4f33b9de",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 356,
+      "height": 500
+    },
+    {
+      "id": "lvis_376802",
+      "url": "http://images.cocodataset.org/train2017/000000376802.jpg",
+      "path": "raw/images/000000376802.jpg",
+      "bytes": 174940,
+      "sha256": "6f780feeef69f39e494deff9a69a43df96c85f0cf4c9f9e705ef8182088944a9",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "id": "lvis_465675",
+      "url": "http://images.cocodataset.org/val2017/000000465675.jpg",
+      "path": "raw/images/000000465675.jpg",
+      "bytes": 125404,
+      "sha256": "5ce1574df63983dcb03c6ac6c6c115f2ba148ed6d24f1aefc8701c28264ee8ad",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 403
+    },
+    {
+      "id": "lvis_167166",
+      "url": "http://images.cocodataset.org/train2017/000000167166.jpg",
+      "path": "raw/images/000000167166.jpg",
+      "bytes": 173800,
+      "sha256": "a4bb07d0b15f2a5d5d6177eb8a3343fed454ab5e637da2fc7cd89cc9ab09a395",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 425
+    },
+    {
+      "id": "lvis_29761",
+      "url": "http://images.cocodataset.org/train2017/000000029761.jpg",
+      "path": "raw/images/000000029761.jpg",
+      "bytes": 173031,
+      "sha256": "f1c55109b06f21bfb682c6e359d0a0761d9aa85d6f2303c2f230907598d43f0f",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": "lvis_471136",
+      "url": "http://images.cocodataset.org/train2017/000000471136.jpg",
+      "path": "raw/images/000000471136.jpg",
+      "bytes": 235719,
+      "sha256": "5d1747f0d8131b0d58932c8c7d3c904466f828cf27e218e228e24edd842925eb",
+      "license": "COCO 图片（LVIS 标注，CC BY 4.0 标注 / Flickr 原图许可）",
+      "width": 640,
+      "height": 425
+    }
+  ]
+}

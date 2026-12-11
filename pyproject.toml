@@ -1,0 +1,52 @@
+[project]
+name = "sota_real_det_seg"
+version = "0.1.0"
+description = "sota_real 系列 · 目标检测 / 实例分割方向：YOLOv8-seg vs SAM 3.1 vs 2026 SOTA（RF-DETR-Seg）的本地统一评测"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "hrzn" }]
+dependencies = [
+    "numpy>=1.26",
+    "pillow>=10",
+    "tqdm>=4.66",
+    "matplotlib>=3.8",
+    "pycocotools>=2.0.7",
+    "torch>=2.7",
+    "torchvision>=0.22",
+    "ultralytics>=8.3",
+    "rfdetr>=1.12",
+    "supervision>=0.26",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+sota-real-det-seg = "sota_real_det_seg.cli.main:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["sota_real_det_seg*"]
+
+# ---------------------------------------------------------------- uv
+# torch 直接用 PyPI 的 CUDA 构建（nvidia-* 依赖随 PyPI 镜像一起拉取，避免 pypi.nvidia.com 不稳定）
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

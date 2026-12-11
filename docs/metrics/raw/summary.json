@@ -1,0 +1,149 @@
+{
+  "version": "0.1.0",
+  "methods": {
+    "rfdetr_seg_2xl": {
+      "method": "rfdetr_seg_2xl",
+      "dataset": "industrial20",
+      "metrics": {
+        "box_ap": 0.4266,
+        "box_ap50": 0.5031,
+        "box_ap75": 0.4765,
+        "box_ap_medium": 0.4173,
+        "box_ap_large": 0.372,
+        "mask_ap": 0.4083,
+        "mask_ap50": 0.5109,
+        "mask_ap75": 0.4249,
+        "mask_ap_medium": 0.4051,
+        "mask_ap_large": 0.342,
+        "box_ap_coco3": 0.711,
+        "box_ap50_coco3": 0.8384,
+        "mask_ap_coco3": 0.6805,
+        "mask_ap50_coco3": 0.8514,
+        "ap_truck": 0.6173,
+        "ap_train": 0.5241,
+        "ap_boat": 0.9,
+        "ap_machinery": 0.0,
+        "ap_storage_tank": 0.0,
+        "inference_s_per_image": 0.0465,
+        "vram_peak_gb": 0.388,
+        "load_s": 0.81
+      },
+      "artifacts": {
+        "pred_coco.json": "outputs/rfdetr_seg_2xl/pred_coco.json",
+        "timings.json": "outputs/rfdetr_seg_2xl/timings.json"
+      },
+      "notes": "RF-DETR-Seg-2XL（Roboflow，2026 实时分割 SOTA，Apache-2.0）；计时=单张推理中位数（预热后，不含权重加载）；闭集模型仅能输出 truck/train/boat，machinery 与 storage tank 记为未覆盖。"
+    },
+    "sam3_1": {
+      "method": "sam3_1",
+      "dataset": "industrial20",
+      "metrics": {
+        "box_ap": 0.5739,
+        "box_ap50": 0.6467,
+        "box_ap75": 0.6231,
+        "box_ap_medium": 0.607,
+        "box_ap_large": 0.7806,
+        "mask_ap": 0.5477,
+        "mask_ap50": 0.6465,
+        "mask_ap75": 0.6062,
+        "mask_ap_medium": 0.5714,
+        "mask_ap_large": 0.7408,
+        "box_ap_coco3": 0.4557,
+        "box_ap50_coco3": 0.5463,
+        "mask_ap_coco3": 0.4388,
+        "mask_ap50_coco3": 0.546,
+        "ap_truck": 0.6994,
+        "ap_train": 0.617,
+        "ap_boat": 0.0,
+        "ap_machinery": 0.5639,
+        "ap_storage_tank": 0.8579,
+        "inference_s_per_image": 0.9416,
+        "vram_peak_gb": 4.694,
+        "load_s": 5.08
+      },
+      "artifacts": {
+        "pred_coco.json": "outputs/sam3_1/pred_coco.json",
+        "timings.json": "outputs/sam3_1/timings.json"
+      },
+      "notes": "SAM 3.1（Meta，开放词表文本提示实例分割）；计时=单张推理中位数（预热后，不含权重加载）；闭集模型仅能输出 truck/train/boat，machinery 与 storage tank 记为未覆盖。"
+    },
+    "yolo26s_seg": {
+      "method": "yolo26s_seg",
+      "dataset": "industrial20",
+      "metrics": {
+        "box_ap": 0.3693,
+        "box_ap50": 0.4707,
+        "box_ap75": 0.4184,
+        "box_ap_medium": 0.3711,
+        "box_ap_large": 0.3002,
+        "mask_ap": 0.2834,
+        "mask_ap50": 0.4562,
+        "mask_ap75": 0.1836,
+        "mask_ap_medium": 0.2798,
+        "mask_ap_large": 0.2702,
+        "box_ap_coco3": 0.6155,
+        "box_ap50_coco3": 0.7846,
+        "mask_ap_coco3": 0.4724,
+        "mask_ap50_coco3": 0.7603,
+        "ap_truck": 0.5347,
+        "ap_train": 0.3824,
+        "ap_boat": 0.5,
+        "ap_machinery": 0.0,
+        "ap_storage_tank": 0.0,
+        "inference_s_per_image": 0.008,
+        "vram_peak_gb": 0.226,
+        "load_s": 0.04
+      },
+      "artifacts": {
+        "pred_coco.json": "outputs/yolo26s_seg/pred_coco.json",
+        "timings.json": "outputs/yolo26s_seg/timings.json"
+      },
+      "notes": "YOLO26s-seg（Ultralytics 2026 端到端，AGPL-3.0）；计时=单张推理中位数（预热后，不含权重加载）；闭集模型仅能输出 truck/train/boat，machinery 与 storage tank 记为未覆盖。"
+    },
+    "yolov8s_seg": {
+      "method": "yolov8s_seg",
+      "dataset": "industrial20",
+      "metrics": {
+        "box_ap": 0.4193,
+        "box_ap50": 0.4906,
+        "box_ap75": 0.4318,
+        "box_ap_medium": 0.4221,
+        "box_ap_large": 0.3146,
+        "mask_ap": 0.3104,
+        "mask_ap50": 0.4707,
+        "mask_ap75": 0.4083,
+        "mask_ap_medium": 0.3068,
+        "mask_ap_large": 0.2761,
+        "box_ap_coco3": 0.6988,
+        "box_ap50_coco3": 0.8177,
+        "mask_ap_coco3": 0.5173,
+        "mask_ap50_coco3": 0.7845,
+        "ap_truck": 0.5481,
+        "ap_train": 0.404,
+        "ap_boat": 0.6,
+        "ap_machinery": 0.0,
+        "ap_storage_tank": 0.0,
+        "inference_s_per_image": 0.0074,
+        "vram_peak_gb": 0.226,
+        "load_s": 0.23
+      },
+      "artifacts": {
+        "pred_coco.json": "outputs/yolov8s_seg/pred_coco.json",
+        "timings.json": "outputs/yolov8s_seg/timings.json"
+      },
+      "notes": "YOLOv8s-seg（Ultralytics，AGPL-3.0）；计时=单张推理中位数（预热后，不含权重加载）；闭集模型仅能输出 truck/train/boat，machinery 与 storage tank 记为未覆盖。"
+    }
+  },
+  "dataset": {
+    "name": "industrial20",
+    "annotations": "data/processed/industrial20/annotations.json",
+    "instances": {
+      "truck": 16,
+      "train": 31,
+      "boat": 1,
+      "machinery": 11,
+      "storage tank": 3
+    },
+    "num_images": 20
+  }
+}

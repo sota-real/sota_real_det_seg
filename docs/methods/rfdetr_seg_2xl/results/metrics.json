@@ -1,0 +1,33 @@
+{
+  "method": "rfdetr_seg_2xl",
+  "dataset": "industrial20",
+  "metrics": {
+    "box_ap": 0.4266,
+    "box_ap50": 0.5031,
+    "box_ap75": 0.4765,
+    "box_ap_medium": 0.4173,
+    "box_ap_large": 0.372,
+    "mask_ap": 0.4083,
+    "mask_ap50": 0.5109,
+    "mask_ap75": 0.4249,
+    "mask_ap_medium": 0.4051,
+    "mask_ap_large": 0.342,
+    "box_ap_coco3": 0.711,
+    "box_ap50_coco3": 0.8384,
+    "mask_ap_coco3": 0.6805,
+    "mask_ap50_coco3": 0.8514,
+    "ap_truck": 0.6173,
+    "ap_train": 0.5241,
+    "ap_boat": 0.9,
+    "ap_machinery": 0.0,
+    "ap_storage_tank": 0.0,
+    "inference_s_per_image": 0.0465,
+    "vram_peak_gb": 0.388,
+    "load_s": 0.81
+  },
+  "artifacts": {
+    "pred_coco.json": "outputs/rfdetr_seg_2xl/pred_coco.json",
+    "timings.json": "outputs/rfdetr_seg_2xl/timings.json"
+  },
+  "notes": "RF-DETR-Seg-2XL（Roboflow，2026 实时分割 SOTA，Apache-2.0）；计时=单张推理中位数（预热后，不含权重加载）；闭集模型仅能输出 truck/train/boat，machinery 与 storage tank 记为未覆盖。"
+}
